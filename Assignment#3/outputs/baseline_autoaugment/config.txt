@@ -1,0 +1,51 @@
+experiment:
+  name: baseline_autoaugment
+  seed: 42
+
+data:
+  root: ./CIFAR10_data
+  train_size: 45000
+  val_size: 5000
+  num_classes: 10
+  image_size: 32
+  mean_mode: per_pixel
+  mean_path: ./CIFAR10_data/cifar10_per_pixel_mean.npy
+
+augmentation:
+  padding: 4
+  random_crop_size: 32
+  horizontal_flip: true
+  autoaugment: cifar10
+  cutout_size: null
+
+model:
+  # ResNet 논문의 ImageNet용 입력부 사용
+  stem: imagenet
+
+training:
+  # 최초 Baseline에서 사용한 ResNet 논문의 64k iteration 설정
+  # max_iterations: 64000
+  num_epochs: 200
+  batch_size: 128
+  optimizer: sgd
+  learning_rate: 0.1
+  momentum: 0.9
+  nesterov: false
+  weight_decay: 0.0005
+  scheduler: cosine
+  eta_min: 0.0
+  # MultiStepLR에서 사용하는 감소 시점
+  lr_milestones: [91, 137]
+  lr_gamma: 0.1
+  num_workers: 4
+  pin_memory: true
+  dropout: false
+  weight_initialization: kaiming_normal
+
+validation:
+  evaluate_every: 1
+  metric: accuracy
+
+output:
+  output_dir: ./outputs
+  top_k: 3

@@ -1,0 +1,1170 @@
+Called with args:
+Namespace(add_params=['color_mode=RGB', 'image_range=1', 'mean=[0.485,0.456,0.406]', 'std=[0.229,0.224,0.225]'], batch_size=2, class_agnostic=False, cuda=True, dataset='voc_2007_train', display_interval=100, epoch=1, learning_rate=0.001, lr_decay_gamma=0.2, lr_decay_step=5, mGPU=False, mode='train', net='resnet18', optimizer='sgd', pretrain=False, resume=False, save_dir='models/tuning/decay_gamma_02_20260728T161148Z', seed=1337, session=1, total_epoch=8, vis_off=True)
+Random seed: 1337
+Current device: CUDA:0
+Using config:
+GENERAL:
+{'MAX_IMG_RATIO': 2.0,
+ 'MAX_IMG_SIZE': 1000,
+ 'MIN_IMG_RATIO': 0.5,
+ 'MIN_IMG_SIZE': 600,
+ 'POOLING_MODE': 'pool',
+ 'POOLING_SIZE': 7}
+TRAIN:
+{'BATCH_SIZE': 2,
+ 'BG_THRESHOLD_HI': 0.5,
+ 'BG_THRESHOLD_LO': 0.0,
+ 'BIAS_DECAY': False,
+ 'DOUBLE_BIAS': True,
+ 'FG_PROPOSAL_FRACTION': 0.25,
+ 'FG_THRESHOLD': 0.5,
+ 'LEARNING_RATE': 0.001,
+ 'LR_DECAY_GAMMA': 0.2,
+ 'LR_DECAY_STEP': 5,
+ 'MOMENTUM': 0.9,
+ 'PROPOSAL_PER_IMG': 256,
+ 'RPN_CLOBBER_POSITIVES': False,
+ 'RPN_FG_LABELS_FRACTION': 0.5,
+ 'RPN_MAX_LABELS': 256,
+ 'RPN_NEGATIVE_OVERLAP': 0.3,
+ 'RPN_NMS_THRESHOLD': 0.7,
+ 'RPN_POSITIVE_OVERLAP': 0.7,
+ 'RPN_POST_NMS_TOP': 2000,
+ 'RPN_PRE_NMS_TOP': 12000,
+ 'USE_FLIPPED': True,
+ 'WEIGHT_DECAY': 0.0005}
+RPN:
+{'ANCHOR_SCALES': [8, 16, 32],
+ 'ANCHOR_RATIOS': [0.5, 1, 2],
+ 'FEATURE_STRIDE': 16}
+Loading image dataset...
+WARNING! Cannot find "devkit_path" in additional parameters. Try to use default path (./data/VOCdevkit)...
+Used image config: {'color_mode': 'RGB', 'range': 1.0, 'mean': [0.485, 0.456, 0.406], 'std': [0.229, 0.224, 0.225]}
+Data for voc_2007_train gt roidb loaded from /home/seonghyeon/faster-rcnn-pytorch/data/cache/voc_2007_train_gt_roidb.pkl
+Loaded PascalVoc 2007 train dataset.
+Appending horizontally-flipped training examples...
+Done.
+Preparing image data...
+Done.
+Filtering image data (remove images without boxes)...
+Before filtering, there are 5002 images...
+After filtering, there are 5002 images...
+Done.
+Output directory: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007
+Loading pretrained weights from /home/seonghyeon/faster-rcnn-pytorch/data/pretrained_model/resnet18.pth...
+Done.
+/home/seonghyeon/miniconda3/envs/faster_rcnn/lib/python3.8/site-packages/torch/functional.py:504: UserWarning: torch.meshgrid: in an upcoming release, it will be required to pass the indexing argument. (Triggered internally at /opt/conda/conda-bld/pytorch_1702400400184/work/aten/src/ATen/native/TensorShape.cpp:3526.)
+  return _VF.meshgrid(tensors, **kwargs)  # type: ignore[attr-defined]
+[session 1][epoch  1/ 8][iter    0/2501]
+loss: 4.2026, learning rate: 1.00e-03, time cost: 0.714825
+rpn_cls: 0.6922, rpn_box: 0.0901, rcnn_cls: 3.2450, rcnn_box 0.1754
+Crop image "003024_f": 1000x416 -> 832x416
+Crop image "002848_f": 1000x192 -> 384x192
+Crop image "001172_f": 1000x374 -> 748x374
+[session 1][epoch  1/ 8][iter  100/2501]
+loss: 1.5259, learning rate: 1.00e-03, time cost: 5.336182
+rpn_cls: 0.4387, rpn_box: 0.0248, rcnn_cls: 0.5325, rcnn_box 0.1477
+Crop image "007323_f": 456x1000 -> 456x912
+Crop image "001557_f": 1000x278 -> 556x278
+Crop image "005260_f": 1000x470 -> 816x470
+Crop image "000463_f": 1000x350 -> 700x350
+Crop image "008338_f": 1000x336 -> 672x336
+[session 1][epoch  1/ 8][iter  200/2501]
+loss: 1.0975, learning rate: 1.00e-03, time cost: 5.174125
+rpn_cls: 0.2055, rpn_box: 0.0164, rcnn_cls: 0.5960, rcnn_box 0.2855
+Crop image "002848": 1000x192 -> 384x192
+Crop image "005260": 1000x470 -> 940x470
+Crop image "008213_f": 1000x448 -> 896x448
+Crop image "007113_f": 318x1000 -> 318x636
+[session 1][epoch  1/ 8][iter  300/2501]
+loss: 0.9539, learning rate: 1.00e-03, time cost: 4.701338
+rpn_cls: 0.1874, rpn_box: 0.0248, rcnn_cls: 0.3007, rcnn_box 0.2566
+Crop image "007923_f": 1000x470 -> 940x470
+[session 1][epoch  1/ 8][iter  400/2501]
+loss: 0.9902, learning rate: 1.00e-03, time cost: 4.907756
+rpn_cls: 0.0718, rpn_box: 0.0140, rcnn_cls: 0.2296, rcnn_box 0.1019
+Crop image "004876_f": 1000x496 -> 964x496
+Crop image "008213": 1000x448 -> 723x448
+[session 1][epoch  1/ 8][iter  500/2501]
+loss: 0.9612, learning rate: 1.00e-03, time cost: 4.765214
+rpn_cls: 0.2077, rpn_box: 0.0482, rcnn_cls: 0.3343, rcnn_box 0.1247
+Crop image "005337_f": 1000x446 -> 892x446
+Crop image "006569_f": 1000x458 -> 874x458
+[session 1][epoch  1/ 8][iter  600/2501]
+loss: 0.9468, learning rate: 1.00e-03, time cost: 4.729731
+rpn_cls: 0.3532, rpn_box: 0.1993, rcnn_cls: 0.3374, rcnn_box 0.1524
+Crop image "008995": 312x1000 -> 312x493
+[session 1][epoch  1/ 8][iter  700/2501]
+loss: 0.9803, learning rate: 1.00e-03, time cost: 4.634040
+rpn_cls: 0.3719, rpn_box: 0.0921, rcnn_cls: 0.2664, rcnn_box 0.1109
+Crop image "004675": 1000x380 -> 760x380
+Crop image "006501_f": 1000x422 -> 844x422
+Crop image "007113": 318x1000 -> 318x636
+Crop image "008633": 1000x494 -> 988x494
+Crop image "000306": 1000x352 -> 704x352
+[session 1][epoch  1/ 8][iter  800/2501]
+loss: 0.9772, learning rate: 1.00e-03, time cost: 4.781134
+rpn_cls: 0.4446, rpn_box: 0.1925, rcnn_cls: 0.6207, rcnn_box 0.5062
+Crop image "003898_f": 1000x370 -> 671x370
+[session 1][epoch  1/ 8][iter  900/2501]
+loss: 0.9739, learning rate: 1.00e-03, time cost: 4.984610
+rpn_cls: 0.1890, rpn_box: 0.0432, rcnn_cls: 0.3363, rcnn_box 0.1943
+Crop image "000262": 1000x392 -> 550x392
+[session 1][epoch  1/ 8][iter 1000/2501]
+loss: 0.9692, learning rate: 1.00e-03, time cost: 4.841773
+rpn_cls: 0.3096, rpn_box: 0.0436, rcnn_cls: 0.2990, rcnn_box 0.1461
+Crop image "008338": 1000x336 -> 672x336
+[session 1][epoch  1/ 8][iter 1100/2501]
+loss: 0.9421, learning rate: 1.00e-03, time cost: 5.067500
+rpn_cls: 0.1976, rpn_box: 0.0118, rcnn_cls: 0.1973, rcnn_box 0.0639
+Crop image "006524_f": 1000x194 -> 388x194
+Crop image "008923": 1000x418 -> 836x418
+[session 1][epoch  1/ 8][iter 1200/2501]
+loss: 0.9777, learning rate: 1.00e-03, time cost: 5.154676
+rpn_cls: 0.1102, rpn_box: 0.0315, rcnn_cls: 0.1538, rcnn_box 0.1852
+Crop image "008995_f": 312x1000 -> 312x493
+[session 1][epoch  1/ 8][iter 1300/2501]
+loss: 0.8579, learning rate: 1.00e-03, time cost: 5.055307
+rpn_cls: 0.3415, rpn_box: 0.0270, rcnn_cls: 0.1828, rcnn_box 0.0750
+Crop image "007923": 1000x470 -> 886x470
+Crop image "000463": 1000x350 -> 655x350
+Crop image "007819": 1000x416 -> 832x416
+[session 1][epoch  1/ 8][iter 1400/2501]
+loss: 0.8207, learning rate: 1.00e-03, time cost: 5.017576
+rpn_cls: 0.2509, rpn_box: 0.0298, rcnn_cls: 0.5026, rcnn_box 0.3900
+Crop image "008053_f": 488x1000 -> 488x976
+Crop image "002594": 1000x470 -> 940x470
+[session 1][epoch  1/ 8][iter 1500/2501]
+loss: 0.8789, learning rate: 1.00e-03, time cost: 4.993790
+rpn_cls: 0.2322, rpn_box: 0.0286, rcnn_cls: 0.4430, rcnn_box 0.3904
+[session 1][epoch  1/ 8][iter 1600/2501]
+loss: 0.8580, learning rate: 1.00e-03, time cost: 5.025916
+rpn_cls: 0.0948, rpn_box: 0.0156, rcnn_cls: 0.1785, rcnn_box 0.0701
+Crop image "005337": 1000x446 -> 806x446
+Crop image "007819_f": 1000x416 -> 832x416
+Crop image "000306_f": 1000x352 -> 704x352
+[session 1][epoch  1/ 8][iter 1700/2501]
+loss: 0.9632, learning rate: 1.00e-03, time cost: 5.077243
+rpn_cls: 0.1921, rpn_box: 0.0843, rcnn_cls: 0.2360, rcnn_box 0.2053
+Crop image "001557": 1000x278 -> 556x278
+Crop image "008053": 488x1000 -> 488x976
+Crop image "001676": 1000x472 -> 944x472
+[session 1][epoch  1/ 8][iter 1800/2501]
+loss: 0.8768, learning rate: 1.00e-03, time cost: 4.863256
+rpn_cls: 0.1413, rpn_box: 0.0181, rcnn_cls: 0.2178, rcnn_box 0.1043
+Crop image "007323": 456x1000 -> 456x912
+Crop image "003024": 1000x416 -> 832x416
+Crop image "003939": 1000x396 -> 792x396
+[session 1][epoch  1/ 8][iter 1900/2501]
+loss: 0.8928, learning rate: 1.00e-03, time cost: 4.944549
+rpn_cls: 0.1149, rpn_box: 0.0351, rcnn_cls: 0.0782, rcnn_box 0.0859
+Crop image "000200_f": 1000x498 -> 996x498
+Crop image "008633_f": 1000x494 -> 988x494
+Crop image "006501": 1000x422 -> 805x422
+Crop image "004876": 1000x496 -> 992x496
+Crop image "001676_f": 1000x472 -> 944x472
+[session 1][epoch  1/ 8][iter 2000/2501]
+loss: 0.8822, learning rate: 1.00e-03, time cost: 5.139603
+rpn_cls: 0.2512, rpn_box: 0.0300, rcnn_cls: 0.1876, rcnn_box 0.1693
+Crop image "003898": 1000x370 -> 740x370
+Crop image "000200": 1000x498 -> 983x498
+Crop image "006569": 1000x458 -> 916x458
+Crop image "000262_f": 1000x392 -> 784x392
+[session 1][epoch  1/ 8][iter 2100/2501]
+loss: 0.8321, learning rate: 1.00e-03, time cost: 5.288805
+rpn_cls: 0.1387, rpn_box: 0.0335, rcnn_cls: 0.1896, rcnn_box 0.1481
+[session 1][epoch  1/ 8][iter 2200/2501]
+loss: 0.8211, learning rate: 1.00e-03, time cost: 5.403876
+rpn_cls: 0.3826, rpn_box: 0.1088, rcnn_cls: 0.2425, rcnn_box 0.1832
+Crop image "001346_f": 1000x458 -> 911x458
+Crop image "003939_f": 1000x396 -> 792x396
+Crop image "002594_f": 1000x470 -> 940x470
+Crop image "001346": 1000x458 -> 916x458
+Crop image "008923_f": 1000x418 -> 798x418
+[session 1][epoch  1/ 8][iter 2300/2501]
+loss: 0.8603, learning rate: 1.00e-03, time cost: 5.337877
+rpn_cls: 0.3777, rpn_box: 0.1862, rcnn_cls: 0.5659, rcnn_box 0.4704
+[session 1][epoch  1/ 8][iter 2400/2501]
+loss: 0.8563, learning rate: 1.00e-03, time cost: 5.160017
+rpn_cls: 0.1102, rpn_box: 0.0061, rcnn_cls: 0.1124, rcnn_box 0.1167
+Crop image "001172": 1000x374 -> 748x374
+Crop image "006524": 1000x194 -> 388x194
+Crop image "004675_f": 1000x380 -> 756x380
+[session 1][epoch  1/ 8][iter 2500/2501]
+loss: 0.7756, learning rate: 1.00e-03, time cost: 5.298411
+rpn_cls: 0.2742, rpn_box: 0.0800, rcnn_cls: 0.1772, rcnn_box 0.1875
+Model saved: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007/frcnn_1_1.pth
+[session 1][epoch  2/ 8][iter    0/2501]
+loss: 0.8135, learning rate: 1.00e-03, time cost: 0.050596
+rpn_cls: 0.2128, rpn_box: 0.0199, rcnn_cls: 0.2991, rcnn_box 0.2817
+Crop image "004675_f": 1000x380 -> 756x380
+Crop image "005337_f": 1000x446 -> 892x446
+[session 1][epoch  2/ 8][iter  100/2501]
+loss: 0.8163, learning rate: 1.00e-03, time cost: 5.055280
+rpn_cls: 0.1440, rpn_box: 0.0259, rcnn_cls: 0.2968, rcnn_box 0.2480
+Crop image "003939": 1000x396 -> 792x396
+Crop image "007323_f": 456x1000 -> 456x912
+Crop image "008995_f": 312x1000 -> 312x493
+Crop image "002594_f": 1000x470 -> 940x470
+Crop image "008338": 1000x336 -> 672x336
+[session 1][epoch  2/ 8][iter  200/2501]
+loss: 0.7984, learning rate: 1.00e-03, time cost: 5.288419
+rpn_cls: 0.1116, rpn_box: 0.0104, rcnn_cls: 0.1629, rcnn_box 0.1684
+Crop image "007923_f": 1000x470 -> 940x470
+[session 1][epoch  2/ 8][iter  300/2501]
+loss: 0.8320, learning rate: 1.00e-03, time cost: 5.239886
+rpn_cls: 0.1260, rpn_box: 0.0231, rcnn_cls: 0.1985, rcnn_box 0.1408
+Crop image "000200": 1000x498 -> 983x498
+[session 1][epoch  2/ 8][iter  400/2501]
+loss: 0.7521, learning rate: 1.00e-03, time cost: 5.168544
+rpn_cls: 0.2423, rpn_box: 0.0195, rcnn_cls: 0.3106, rcnn_box 0.2693
+Crop image "006569_f": 1000x458 -> 874x458
+Crop image "003024": 1000x416 -> 832x416
+Crop image "007113": 318x1000 -> 318x636
+Crop image "008213_f": 1000x448 -> 896x448
+Crop image "003939_f": 1000x396 -> 792x396
+[session 1][epoch  2/ 8][iter  500/2501]
+loss: 0.8068, learning rate: 1.00e-03, time cost: 5.372310
+rpn_cls: 0.2873, rpn_box: 0.0857, rcnn_cls: 0.3447, rcnn_box 0.3192
+Crop image "004675": 1000x380 -> 760x380
+Crop image "001172_f": 1000x374 -> 748x374
+Crop image "006524": 1000x194 -> 388x194
+Crop image "008338_f": 1000x336 -> 672x336
+[session 1][epoch  2/ 8][iter  600/2501]
+loss: 0.7849, learning rate: 1.00e-03, time cost: 5.203238
+rpn_cls: 0.1818, rpn_box: 0.0213, rcnn_cls: 0.2567, rcnn_box 0.1538
+Crop image "000463_f": 1000x350 -> 700x350
+Crop image "001172": 1000x374 -> 748x374
+Crop image "005260": 1000x470 -> 940x470
+Crop image "002594": 1000x470 -> 940x470
+[session 1][epoch  2/ 8][iter  700/2501]
+loss: 0.8576, learning rate: 1.00e-03, time cost: 5.432730
+rpn_cls: 0.1247, rpn_box: 0.0383, rcnn_cls: 0.3059, rcnn_box 0.3125
+[session 1][epoch  2/ 8][iter  800/2501]
+loss: 0.8628, learning rate: 1.00e-03, time cost: 5.255415
+rpn_cls: 0.1300, rpn_box: 0.0275, rcnn_cls: 0.2388, rcnn_box 0.2742
+Crop image "002848_f": 1000x192 -> 384x192
+Crop image "004876": 1000x496 -> 992x496
+Crop image "006524_f": 1000x194 -> 388x194
+[session 1][epoch  2/ 8][iter  900/2501]
+loss: 0.8597, learning rate: 1.00e-03, time cost: 5.291006
+rpn_cls: 0.1052, rpn_box: 0.0123, rcnn_cls: 0.2474, rcnn_box 0.1478
+Crop image "007819": 1000x416 -> 832x416
+[session 1][epoch  2/ 8][iter 1000/2501]
+loss: 0.8264, learning rate: 1.00e-03, time cost: 5.279247
+rpn_cls: 0.0908, rpn_box: 0.0324, rcnn_cls: 0.1617, rcnn_box 0.1221
+Crop image "005337": 1000x446 -> 806x446
+Crop image "008995": 312x1000 -> 312x493
+[session 1][epoch  2/ 8][iter 1100/2501]
+loss: 0.7562, learning rate: 1.00e-03, time cost: 5.272635
+rpn_cls: 0.2276, rpn_box: 0.0694, rcnn_cls: 0.2858, rcnn_box 0.1600
+Crop image "003898": 1000x370 -> 740x370
+Crop image "000306": 1000x352 -> 704x352
+[session 1][epoch  2/ 8][iter 1200/2501]
+loss: 0.8051, learning rate: 1.00e-03, time cost: 5.364728
+rpn_cls: 0.3610, rpn_box: 0.0812, rcnn_cls: 0.2122, rcnn_box 0.2736
+Crop image "008053_f": 488x1000 -> 488x976
+Crop image "003898_f": 1000x370 -> 671x370
+Crop image "007819_f": 1000x416 -> 832x416
+[session 1][epoch  2/ 8][iter 1300/2501]
+loss: 0.8672, learning rate: 1.00e-03, time cost: 5.300235
+rpn_cls: 0.1881, rpn_box: 0.0515, rcnn_cls: 0.1927, rcnn_box 0.2470
+Crop image "007113_f": 318x1000 -> 318x636
+Crop image "008053": 488x1000 -> 488x976
+[session 1][epoch  2/ 8][iter 1400/2501]
+loss: 0.8479, learning rate: 1.00e-03, time cost: 5.476848
+rpn_cls: 0.5517, rpn_box: 0.1175, rcnn_cls: 0.4378, rcnn_box 0.3198
+Crop image "005260_f": 1000x470 -> 816x470
+Crop image "000463": 1000x350 -> 655x350
+[session 1][epoch  2/ 8][iter 1500/2501]
+loss: 0.7644, learning rate: 1.00e-03, time cost: 5.319828
+rpn_cls: 0.4097, rpn_box: 0.1443, rcnn_cls: 0.4347, rcnn_box 0.3293
+Crop image "001346_f": 1000x458 -> 911x458
+[session 1][epoch  2/ 8][iter 1600/2501]
+loss: 0.8640, learning rate: 1.00e-03, time cost: 5.375822
+rpn_cls: 0.1623, rpn_box: 0.0073, rcnn_cls: 0.2233, rcnn_box 0.1060
+Crop image "006501_f": 1000x422 -> 844x422
+Crop image "003024_f": 1000x416 -> 832x416
+Crop image "008633_f": 1000x494 -> 988x494
+Crop image "006501": 1000x422 -> 805x422
+[session 1][epoch  2/ 8][iter 1700/2501]
+loss: 0.7820, learning rate: 1.00e-03, time cost: 5.416867
+rpn_cls: 0.1231, rpn_box: 0.0288, rcnn_cls: 0.2654, rcnn_box 0.2029
+Crop image "007923": 1000x470 -> 886x470
+[session 1][epoch  2/ 8][iter 1800/2501]
+loss: 0.7800, learning rate: 1.00e-03, time cost: 5.362689
+rpn_cls: 0.2535, rpn_box: 0.1552, rcnn_cls: 0.3703, rcnn_box 0.2773
+Crop image "001557": 1000x278 -> 556x278
+[session 1][epoch  2/ 8][iter 1900/2501]
+loss: 0.7994, learning rate: 1.00e-03, time cost: 5.393380
+rpn_cls: 0.2774, rpn_box: 0.1073, rcnn_cls: 0.2410, rcnn_box 0.2332
+Crop image "008923": 1000x418 -> 836x418
+Crop image "008633": 1000x494 -> 988x494
+Crop image "004876_f": 1000x496 -> 964x496
+Crop image "000200_f": 1000x498 -> 996x498
+[session 1][epoch  2/ 8][iter 2000/2501]
+loss: 0.7771, learning rate: 1.00e-03, time cost: 5.452563
+rpn_cls: 0.2606, rpn_box: 0.0231, rcnn_cls: 0.3508, rcnn_box 0.2522
+Crop image "008213": 1000x448 -> 723x448
+[session 1][epoch  2/ 8][iter 2100/2501]
+loss: 0.7628, learning rate: 1.00e-03, time cost: 5.376784
+rpn_cls: 0.2111, rpn_box: 0.0893, rcnn_cls: 0.2445, rcnn_box 0.2328
+Crop image "006569": 1000x458 -> 916x458
+Crop image "001346": 1000x458 -> 916x458
+Crop image "001676_f": 1000x472 -> 944x472
+[session 1][epoch  2/ 8][iter 2200/2501]
+loss: 0.8030, learning rate: 1.00e-03, time cost: 5.484926
+rpn_cls: 0.3978, rpn_box: 0.2003, rcnn_cls: 0.1909, rcnn_box 0.0741
+Crop image "008923_f": 1000x418 -> 798x418
+Crop image "001557_f": 1000x278 -> 556x278
+Crop image "000262_f": 1000x392 -> 784x392
+Crop image "001676": 1000x472 -> 944x472
+[session 1][epoch  2/ 8][iter 2300/2501]
+loss: 0.7852, learning rate: 1.00e-03, time cost: 5.577435
+rpn_cls: 0.0728, rpn_box: 0.0278, rcnn_cls: 0.1542, rcnn_box 0.0840
+Crop image "000306_f": 1000x352 -> 704x352
+Crop image "007323": 456x1000 -> 456x912
+Crop image "002848": 1000x192 -> 384x192
+[session 1][epoch  2/ 8][iter 2400/2501]
+loss: 0.7726, learning rate: 1.00e-03, time cost: 5.461320
+rpn_cls: 0.1287, rpn_box: 0.0397, rcnn_cls: 0.2731, rcnn_box 0.1337
+Crop image "000262": 1000x392 -> 550x392
+[session 1][epoch  2/ 8][iter 2500/2501]
+loss: 0.7571, learning rate: 1.00e-03, time cost: 5.400807
+rpn_cls: 0.1567, rpn_box: 0.0532, rcnn_cls: 0.2342, rcnn_box 0.1485
+Model saved: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007/frcnn_1_2.pth
+[session 1][epoch  3/ 8][iter    0/2501]
+loss: 0.4290, learning rate: 1.00e-03, time cost: 0.053377
+rpn_cls: 0.0588, rpn_box: 0.0743, rcnn_cls: 0.1962, rcnn_box 0.0996
+Crop image "008633": 1000x494 -> 988x494
+Crop image "006524": 1000x194 -> 388x194
+Crop image "000262": 1000x392 -> 550x392
+Crop image "007113_f": 318x1000 -> 318x636
+Crop image "005337_f": 1000x446 -> 892x446
+[session 1][epoch  3/ 8][iter  100/2501]
+loss: 0.7544, learning rate: 1.00e-03, time cost: 5.456056
+rpn_cls: 0.2411, rpn_box: 0.0878, rcnn_cls: 0.1550, rcnn_box 0.2450
+[session 1][epoch  3/ 8][iter  200/2501]
+loss: 0.7244, learning rate: 1.00e-03, time cost: 5.398000
+rpn_cls: 0.1724, rpn_box: 0.0843, rcnn_cls: 0.4845, rcnn_box 0.4872
+Crop image "000200_f": 1000x498 -> 996x498
+Crop image "006569": 1000x458 -> 916x458
+[session 1][epoch  3/ 8][iter  300/2501]
+loss: 0.8050, learning rate: 1.00e-03, time cost: 5.430470
+rpn_cls: 0.1396, rpn_box: 0.0780, rcnn_cls: 0.6078, rcnn_box 0.1959
+Crop image "007923": 1000x470 -> 886x470
+Crop image "001346": 1000x458 -> 916x458
+Crop image "004675_f": 1000x380 -> 756x380
+[session 1][epoch  3/ 8][iter  400/2501]
+loss: 0.7947, learning rate: 1.00e-03, time cost: 5.613378
+rpn_cls: 0.1325, rpn_box: 0.0258, rcnn_cls: 0.1542, rcnn_box 0.1009
+Crop image "003024_f": 1000x416 -> 832x416
+Crop image "003898": 1000x370 -> 740x370
+[session 1][epoch  3/ 8][iter  500/2501]
+loss: 0.7307, learning rate: 1.00e-03, time cost: 5.540704
+rpn_cls: 0.1256, rpn_box: 0.0267, rcnn_cls: 0.1201, rcnn_box 0.1498
+Crop image "007819": 1000x416 -> 832x416
+Crop image "002594": 1000x470 -> 940x470
+Crop image "008995": 312x1000 -> 312x493
+Crop image "000262_f": 1000x392 -> 784x392
+Crop image "000306": 1000x352 -> 704x352
+[session 1][epoch  3/ 8][iter  600/2501]
+loss: 0.7423, learning rate: 1.00e-03, time cost: 5.467249
+rpn_cls: 0.1278, rpn_box: 0.0464, rcnn_cls: 0.3858, rcnn_box 0.2440
+Crop image "006501": 1000x422 -> 805x422
+Crop image "008338": 1000x336 -> 672x336
+[session 1][epoch  3/ 8][iter  700/2501]
+loss: 0.7928, learning rate: 1.00e-03, time cost: 5.513124
+rpn_cls: 0.2630, rpn_box: 0.2960, rcnn_cls: 0.6073, rcnn_box 0.2789
+Crop image "005260_f": 1000x470 -> 816x470
+Crop image "002848": 1000x192 -> 384x192
+[session 1][epoch  3/ 8][iter  800/2501]
+loss: 0.7449, learning rate: 1.00e-03, time cost: 5.606903
+rpn_cls: 0.1571, rpn_box: 0.0450, rcnn_cls: 0.2606, rcnn_box 0.2649
+Crop image "005337": 1000x446 -> 806x446
+Crop image "000463_f": 1000x350 -> 700x350
+Crop image "006524_f": 1000x194 -> 388x194
+[session 1][epoch  3/ 8][iter  900/2501]
+loss: 0.7152, learning rate: 1.00e-03, time cost: 5.666034
+rpn_cls: 0.5115, rpn_box: 0.1092, rcnn_cls: 0.3287, rcnn_box 0.3509
+Crop image "004876_f": 1000x496 -> 964x496
+Crop image "008053_f": 488x1000 -> 488x976
+Crop image "008053": 488x1000 -> 488x976
+Crop image "003939_f": 1000x396 -> 792x396
+Crop image "007113": 318x1000 -> 318x636
+Crop image "003024": 1000x416 -> 832x416
+[session 1][epoch  3/ 8][iter 1000/2501]
+loss: 0.7633, learning rate: 1.00e-03, time cost: 5.891638
+rpn_cls: 0.1588, rpn_box: 0.0643, rcnn_cls: 0.2881, rcnn_box 0.3612
+Crop image "001557_f": 1000x278 -> 556x278
+Crop image "008923_f": 1000x418 -> 798x418
+Crop image "003898_f": 1000x370 -> 671x370
+[session 1][epoch  3/ 8][iter 1100/2501]
+loss: 0.7998, learning rate: 1.00e-03, time cost: 5.809251
+rpn_cls: 0.1581, rpn_box: 0.0373, rcnn_cls: 0.2449, rcnn_box 0.1307
+Crop image "000306_f": 1000x352 -> 704x352
+Crop image "001172_f": 1000x374 -> 748x374
+Crop image "002594_f": 1000x470 -> 940x470
+Crop image "008633_f": 1000x494 -> 988x494
+[session 1][epoch  3/ 8][iter 1200/2501]
+loss: 0.8028, learning rate: 1.00e-03, time cost: 5.886793
+rpn_cls: 0.2014, rpn_box: 0.0622, rcnn_cls: 0.1276, rcnn_box 0.1707
+Crop image "008923": 1000x418 -> 836x418
+Crop image "007323": 456x1000 -> 456x912
+[session 1][epoch  3/ 8][iter 1300/2501]
+loss: 0.7897, learning rate: 1.00e-03, time cost: 5.865819
+rpn_cls: 0.2059, rpn_box: 0.0564, rcnn_cls: 0.2830, rcnn_box 0.2709
+Crop image "008213_f": 1000x448 -> 896x448
+Crop image "004876": 1000x496 -> 992x496
+[session 1][epoch  3/ 8][iter 1400/2501]
+loss: 0.7169, learning rate: 1.00e-03, time cost: 5.897976
+rpn_cls: 0.1772, rpn_box: 0.0441, rcnn_cls: 0.2168, rcnn_box 0.1707
+[session 1][epoch  3/ 8][iter 1500/2501]
+loss: 0.6821, learning rate: 1.00e-03, time cost: 5.867094
+rpn_cls: 0.2987, rpn_box: 0.0742, rcnn_cls: 0.2289, rcnn_box 0.1613
+Crop image "008338_f": 1000x336 -> 672x336
+[session 1][epoch  3/ 8][iter 1600/2501]
+loss: 0.7110, learning rate: 1.00e-03, time cost: 5.549661
+rpn_cls: 0.3165, rpn_box: 0.0693, rcnn_cls: 0.3382, rcnn_box 0.2690
+Crop image "003939": 1000x396 -> 792x396
+[session 1][epoch  3/ 8][iter 1700/2501]
+loss: 0.7088, learning rate: 1.00e-03, time cost: 5.810433
+rpn_cls: 0.2268, rpn_box: 0.0274, rcnn_cls: 0.4237, rcnn_box 0.2678
+Crop image "006569_f": 1000x458 -> 874x458
+Crop image "007923_f": 1000x470 -> 940x470
+[session 1][epoch  3/ 8][iter 1800/2501]
+loss: 0.7133, learning rate: 1.00e-03, time cost: 5.823322
+rpn_cls: 0.2152, rpn_box: 0.1545, rcnn_cls: 0.3574, rcnn_box 0.3293
+Crop image "007323_f": 456x1000 -> 456x912
+[session 1][epoch  3/ 8][iter 1900/2501]
+loss: 0.7110, learning rate: 1.00e-03, time cost: 5.878733
+rpn_cls: 0.2730, rpn_box: 0.0640, rcnn_cls: 0.4139, rcnn_box 0.3381
+Crop image "001676": 1000x472 -> 944x472
+Crop image "007819_f": 1000x416 -> 832x416
+[session 1][epoch  3/ 8][iter 2000/2501]
+loss: 0.6709, learning rate: 1.00e-03, time cost: 5.694468
+rpn_cls: 0.3457, rpn_box: 0.0418, rcnn_cls: 0.4290, rcnn_box 0.4088
+Crop image "008213": 1000x448 -> 723x448
+[session 1][epoch  3/ 8][iter 2100/2501]
+loss: 0.7196, learning rate: 1.00e-03, time cost: 5.756706
+rpn_cls: 0.1963, rpn_box: 0.0838, rcnn_cls: 0.2679, rcnn_box 0.3196
+Crop image "001346_f": 1000x458 -> 911x458
+Crop image "000200": 1000x498 -> 983x498
+Crop image "000463": 1000x350 -> 655x350
+[session 1][epoch  3/ 8][iter 2200/2501]
+loss: 0.6963, learning rate: 1.00e-03, time cost: 5.793120
+rpn_cls: 0.0799, rpn_box: 0.0441, rcnn_cls: 0.1752, rcnn_box 0.2330
+Crop image "002848_f": 1000x192 -> 384x192
+Crop image "001676_f": 1000x472 -> 944x472
+Crop image "006501_f": 1000x422 -> 844x422
+[session 1][epoch  3/ 8][iter 2300/2501]
+loss: 0.7076, learning rate: 1.00e-03, time cost: 5.745610
+rpn_cls: 0.1520, rpn_box: 0.0629, rcnn_cls: 0.2812, rcnn_box 0.2348
+Crop image "004675": 1000x380 -> 760x380
+[session 1][epoch  3/ 8][iter 2400/2501]
+loss: 0.7139, learning rate: 1.00e-03, time cost: 5.810088
+rpn_cls: 0.1383, rpn_box: 0.0103, rcnn_cls: 0.1475, rcnn_box 0.1094
+Crop image "001557": 1000x278 -> 556x278
+Crop image "001172": 1000x374 -> 748x374
+Crop image "005260": 1000x470 -> 940x470
+Crop image "008995_f": 312x1000 -> 312x493
+[session 1][epoch  3/ 8][iter 2500/2501]
+loss: 0.7457, learning rate: 1.00e-03, time cost: 5.861885
+rpn_cls: 0.2967, rpn_box: 0.0673, rcnn_cls: 0.4135, rcnn_box 0.4903
+Model saved: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007/frcnn_1_3.pth
+[session 1][epoch  4/ 8][iter    0/2501]
+loss: 0.3446, learning rate: 1.00e-03, time cost: 0.056483
+rpn_cls: 0.0845, rpn_box: 0.0071, rcnn_cls: 0.1540, rcnn_box 0.0989
+Crop image "003898": 1000x370 -> 740x370
+Crop image "000463": 1000x350 -> 655x350
+Crop image "006501": 1000x422 -> 805x422
+[session 1][epoch  4/ 8][iter  100/2501]
+loss: 0.7250, learning rate: 1.00e-03, time cost: 5.743708
+rpn_cls: 0.2838, rpn_box: 0.0758, rcnn_cls: 0.3182, rcnn_box 0.2646
+Crop image "008213": 1000x448 -> 723x448
+Crop image "005260_f": 1000x470 -> 816x470
+[session 1][epoch  4/ 8][iter  200/2501]
+loss: 0.6987, learning rate: 1.00e-03, time cost: 5.833221
+rpn_cls: 0.2609, rpn_box: 0.0537, rcnn_cls: 0.1779, rcnn_box 0.2427
+Crop image "007819": 1000x416 -> 832x416
+Crop image "004876": 1000x496 -> 992x496
+Crop image "003898_f": 1000x370 -> 671x370
+Crop image "000306": 1000x352 -> 704x352
+Crop image "001557": 1000x278 -> 556x278
+[session 1][epoch  4/ 8][iter  300/2501]
+loss: 0.6703, learning rate: 1.00e-03, time cost: 5.826577
+rpn_cls: 0.1199, rpn_box: 0.0256, rcnn_cls: 0.1913, rcnn_box 0.1423
+Crop image "008338": 1000x336 -> 672x336
+Crop image "007113": 318x1000 -> 318x636
+Crop image "006501_f": 1000x422 -> 844x422
+[session 1][epoch  4/ 8][iter  400/2501]
+loss: 0.7116, learning rate: 1.00e-03, time cost: 5.848595
+rpn_cls: 0.3242, rpn_box: 0.0896, rcnn_cls: 0.2763, rcnn_box 0.2281
+Crop image "008633": 1000x494 -> 988x494
+Crop image "008995": 312x1000 -> 312x493
+Crop image "003024": 1000x416 -> 832x416
+[session 1][epoch  4/ 8][iter  500/2501]
+loss: 0.7353, learning rate: 1.00e-03, time cost: 5.712084
+rpn_cls: 0.1264, rpn_box: 0.0854, rcnn_cls: 0.0780, rcnn_box 0.1241
+Crop image "006569": 1000x458 -> 916x458
+Crop image "002848": 1000x192 -> 384x192
+Crop image "006524": 1000x194 -> 388x194
+[session 1][epoch  4/ 8][iter  600/2501]
+loss: 0.6584, learning rate: 1.00e-03, time cost: 5.889589
+rpn_cls: 0.2390, rpn_box: 0.0647, rcnn_cls: 0.2189, rcnn_box 0.1123
+Crop image "008923_f": 1000x418 -> 798x418
+[session 1][epoch  4/ 8][iter  700/2501]
+loss: 0.6790, learning rate: 1.00e-03, time cost: 5.918405
+rpn_cls: 0.2325, rpn_box: 0.0798, rcnn_cls: 0.2538, rcnn_box 0.2289
+Crop image "001172_f": 1000x374 -> 748x374
+Crop image "004876_f": 1000x496 -> 964x496
+Crop image "008053": 488x1000 -> 488x976
+[session 1][epoch  4/ 8][iter  800/2501]
+loss: 0.6430, learning rate: 1.00e-03, time cost: 5.886240
+rpn_cls: 0.0686, rpn_box: 0.0238, rcnn_cls: 0.4999, rcnn_box 0.3284
+Crop image "007819_f": 1000x416 -> 832x416
+Crop image "003939_f": 1000x396 -> 792x396
+[session 1][epoch  4/ 8][iter  900/2501]
+loss: 0.7120, learning rate: 1.00e-03, time cost: 5.905854
+rpn_cls: 0.0777, rpn_box: 0.0602, rcnn_cls: 0.2559, rcnn_box 0.1204
+[session 1][epoch  4/ 8][iter 1000/2501]
+loss: 0.7315, learning rate: 1.00e-03, time cost: 5.789187
+rpn_cls: 0.2703, rpn_box: 0.1206, rcnn_cls: 0.1978, rcnn_box 0.1397
+Crop image "005260": 1000x470 -> 940x470
+Crop image "007323": 456x1000 -> 456x912
+Crop image "008995_f": 312x1000 -> 312x493
+[session 1][epoch  4/ 8][iter 1100/2501]
+loss: 0.7052, learning rate: 1.00e-03, time cost: 5.976151
+rpn_cls: 0.1432, rpn_box: 0.1686, rcnn_cls: 0.1104, rcnn_box 0.2243
+Crop image "008213_f": 1000x448 -> 896x448
+Crop image "007923": 1000x470 -> 886x470
+[session 1][epoch  4/ 8][iter 1200/2501]
+loss: 0.6880, learning rate: 1.00e-03, time cost: 5.996087
+rpn_cls: 0.1806, rpn_box: 0.0162, rcnn_cls: 0.1237, rcnn_box 0.1090
+Crop image "000262": 1000x392 -> 550x392
+Crop image "002594_f": 1000x470 -> 940x470
+Crop image "000463_f": 1000x350 -> 700x350
+[session 1][epoch  4/ 8][iter 1300/2501]
+loss: 0.7228, learning rate: 1.00e-03, time cost: 6.034490
+rpn_cls: 0.1454, rpn_box: 0.0329, rcnn_cls: 0.2080, rcnn_box 0.2383
+Crop image "008053_f": 488x1000 -> 488x976
+[session 1][epoch  4/ 8][iter 1400/2501]
+loss: 0.7128, learning rate: 1.00e-03, time cost: 6.042328
+rpn_cls: 0.2679, rpn_box: 0.0303, rcnn_cls: 0.2997, rcnn_box 0.2372
+Crop image "001172": 1000x374 -> 748x374
+Crop image "008338_f": 1000x336 -> 672x336
+Crop image "001676_f": 1000x472 -> 944x472
+[session 1][epoch  4/ 8][iter 1500/2501]
+loss: 0.7404, learning rate: 1.00e-03, time cost: 6.074406
+rpn_cls: 0.1447, rpn_box: 0.0214, rcnn_cls: 0.1501, rcnn_box 0.1572
+Crop image "002594": 1000x470 -> 940x470
+Crop image "001557_f": 1000x278 -> 556x278
+Crop image "003024_f": 1000x416 -> 832x416
+Crop image "004675_f": 1000x380 -> 756x380
+Crop image "000200_f": 1000x498 -> 996x498
+[session 1][epoch  4/ 8][iter 1600/2501]
+loss: 0.6683, learning rate: 1.00e-03, time cost: 6.151300
+rpn_cls: 0.2298, rpn_box: 0.0517, rcnn_cls: 0.2701, rcnn_box 0.1286
+Crop image "005337_f": 1000x446 -> 892x446
+[session 1][epoch  4/ 8][iter 1700/2501]
+loss: 0.6925, learning rate: 1.00e-03, time cost: 6.157109
+rpn_cls: 0.0295, rpn_box: 0.0280, rcnn_cls: 0.1118, rcnn_box 0.0989
+Crop image "008633_f": 1000x494 -> 988x494
+Crop image "000200": 1000x498 -> 983x498
+[session 1][epoch  4/ 8][iter 1800/2501]
+loss: 0.7147, learning rate: 1.00e-03, time cost: 6.124411
+rpn_cls: 0.0847, rpn_box: 0.0301, rcnn_cls: 0.0753, rcnn_box 0.0952
+Crop image "002848_f": 1000x192 -> 384x192
+Crop image "007113_f": 318x1000 -> 318x636
+Crop image "006524_f": 1000x194 -> 388x194
+[session 1][epoch  4/ 8][iter 1900/2501]
+loss: 0.7059, learning rate: 1.00e-03, time cost: 6.044612
+rpn_cls: 0.0983, rpn_box: 0.0146, rcnn_cls: 0.1706, rcnn_box 0.0945
+Crop image "005337": 1000x446 -> 806x446
+[session 1][epoch  4/ 8][iter 2000/2501]
+loss: 0.7186, learning rate: 1.00e-03, time cost: 6.160580
+rpn_cls: 0.2220, rpn_box: 0.0304, rcnn_cls: 0.2568, rcnn_box 0.2686
+Crop image "006569_f": 1000x458 -> 874x458
+[session 1][epoch  4/ 8][iter 2100/2501]
+loss: 0.6865, learning rate: 1.00e-03, time cost: 5.950490
+rpn_cls: 0.0911, rpn_box: 0.0157, rcnn_cls: 0.1507, rcnn_box 0.1869
+[session 1][epoch  4/ 8][iter 2200/2501]
+loss: 0.6487, learning rate: 1.00e-03, time cost: 6.022905
+rpn_cls: 0.1031, rpn_box: 0.0154, rcnn_cls: 0.1390, rcnn_box 0.1066
+Crop image "000262_f": 1000x392 -> 784x392
+Crop image "003939": 1000x396 -> 792x396
+Crop image "008923": 1000x418 -> 836x418
+Crop image "001346_f": 1000x458 -> 911x458
+[session 1][epoch  4/ 8][iter 2300/2501]
+loss: 0.6521, learning rate: 1.00e-03, time cost: 5.973133
+rpn_cls: 0.1532, rpn_box: 0.0561, rcnn_cls: 0.2290, rcnn_box 0.2696
+Crop image "001346": 1000x458 -> 916x458
+Crop image "001676": 1000x472 -> 944x472
+[session 1][epoch  4/ 8][iter 2400/2501]
+loss: 0.6615, learning rate: 1.00e-03, time cost: 5.943986
+rpn_cls: 0.1753, rpn_box: 0.0553, rcnn_cls: 0.4999, rcnn_box 0.4147
+Crop image "004675": 1000x380 -> 760x380
+Crop image "007323_f": 456x1000 -> 456x912
+Crop image "000306_f": 1000x352 -> 704x352
+Crop image "007923_f": 1000x470 -> 940x470
+[session 1][epoch  4/ 8][iter 2500/2501]
+loss: 0.6800, learning rate: 1.00e-03, time cost: 6.136178
+rpn_cls: 0.4212, rpn_box: 0.1334, rcnn_cls: 0.1601, rcnn_box 0.2048
+Model saved: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007/frcnn_1_4.pth
+[session 1][epoch  5/ 8][iter    0/2501]
+loss: 0.2828, learning rate: 1.00e-03, time cost: 0.061547
+rpn_cls: 0.0608, rpn_box: 0.0528, rcnn_cls: 0.0812, rcnn_box 0.0881
+Crop image "004876": 1000x496 -> 992x496
+Crop image "007113": 318x1000 -> 318x636
+Crop image "002848": 1000x192 -> 384x192
+Crop image "008338_f": 1000x336 -> 672x336
+[session 1][epoch  5/ 8][iter  100/2501]
+loss: 0.6348, learning rate: 1.00e-03, time cost: 6.097694
+rpn_cls: 0.3070, rpn_box: 0.0400, rcnn_cls: 0.1952, rcnn_box 0.2430
+Crop image "007113_f": 318x1000 -> 318x636
+Crop image "007819": 1000x416 -> 832x416
+Crop image "008633_f": 1000x494 -> 988x494
+[session 1][epoch  5/ 8][iter  200/2501]
+loss: 0.5966, learning rate: 1.00e-03, time cost: 6.181645
+rpn_cls: 0.0458, rpn_box: 0.0105, rcnn_cls: 0.2109, rcnn_box 0.1561
+Crop image "005260_f": 1000x470 -> 816x470
+[session 1][epoch  5/ 8][iter  300/2501]
+loss: 0.6614, learning rate: 1.00e-03, time cost: 6.056386
+rpn_cls: 0.1219, rpn_box: 0.1180, rcnn_cls: 0.2672, rcnn_box 0.2376
+Crop image "008213_f": 1000x448 -> 896x448
+Crop image "004876_f": 1000x496 -> 964x496
+[session 1][epoch  5/ 8][iter  400/2501]
+loss: 0.6294, learning rate: 1.00e-03, time cost: 6.013348
+rpn_cls: 0.2369, rpn_box: 0.0311, rcnn_cls: 0.2809, rcnn_box 0.2090
+Crop image "001557_f": 1000x278 -> 556x278
+[session 1][epoch  5/ 8][iter  500/2501]
+loss: 0.7129, learning rate: 1.00e-03, time cost: 6.086361
+rpn_cls: 0.5434, rpn_box: 0.3392, rcnn_cls: 0.2575, rcnn_box 0.2572
+Crop image "001676_f": 1000x472 -> 944x472
+[session 1][epoch  5/ 8][iter  600/2501]
+loss: 0.6502, learning rate: 1.00e-03, time cost: 6.006150
+rpn_cls: 0.1892, rpn_box: 0.1085, rcnn_cls: 0.2510, rcnn_box 0.3119
+Crop image "008995_f": 312x1000 -> 312x493
+[session 1][epoch  5/ 8][iter  700/2501]
+loss: 0.6487, learning rate: 1.00e-03, time cost: 5.967143
+rpn_cls: 0.2185, rpn_box: 0.1018, rcnn_cls: 0.3005, rcnn_box 0.2612
+Crop image "000463": 1000x350 -> 655x350
+Crop image "001557": 1000x278 -> 556x278
+[session 1][epoch  5/ 8][iter  800/2501]
+loss: 0.6773, learning rate: 1.00e-03, time cost: 6.057315
+rpn_cls: 0.1343, rpn_box: 0.0209, rcnn_cls: 0.1345, rcnn_box 0.1775
+Crop image "004675": 1000x380 -> 760x380
+Crop image "003024_f": 1000x416 -> 832x416
+Crop image "003024": 1000x416 -> 832x416
+[session 1][epoch  5/ 8][iter  900/2501]
+loss: 0.6784, learning rate: 1.00e-03, time cost: 6.124784
+rpn_cls: 0.0988, rpn_box: 0.0211, rcnn_cls: 0.1368, rcnn_box 0.1090
+Crop image "008213": 1000x448 -> 723x448
+Crop image "005260": 1000x470 -> 940x470
+[session 1][epoch  5/ 8][iter 1000/2501]
+loss: 0.6365, learning rate: 1.00e-03, time cost: 6.226290
+rpn_cls: 0.2094, rpn_box: 0.0733, rcnn_cls: 0.2330, rcnn_box 0.2306
+Crop image "000200": 1000x498 -> 983x498
+Crop image "007923": 1000x470 -> 886x470
+Crop image "001172_f": 1000x374 -> 748x374
+Crop image "002594": 1000x470 -> 940x470
+[session 1][epoch  5/ 8][iter 1100/2501]
+loss: 0.7036, learning rate: 1.00e-03, time cost: 6.311410
+rpn_cls: 0.1756, rpn_box: 0.0511, rcnn_cls: 0.3760, rcnn_box 0.2712
+Crop image "007323_f": 456x1000 -> 456x912
+Crop image "001172": 1000x374 -> 748x374
+[session 1][epoch  5/ 8][iter 1200/2501]
+loss: 0.6216, learning rate: 1.00e-03, time cost: 6.192698
+rpn_cls: 0.2006, rpn_box: 0.0712, rcnn_cls: 0.2635, rcnn_box 0.3312
+Crop image "001346": 1000x458 -> 916x458
+Crop image "006501": 1000x422 -> 805x422
+Crop image "006501_f": 1000x422 -> 844x422
+[session 1][epoch  5/ 8][iter 1300/2501]
+loss: 0.6731, learning rate: 1.00e-03, time cost: 6.063216
+rpn_cls: 0.2966, rpn_box: 0.0599, rcnn_cls: 0.5505, rcnn_box 0.4323
+Crop image "002594_f": 1000x470 -> 940x470
+Crop image "007323": 456x1000 -> 456x912
+Crop image "005337_f": 1000x446 -> 892x446
+[session 1][epoch  5/ 8][iter 1400/2501]
+loss: 0.6375, learning rate: 1.00e-03, time cost: 6.042145
+rpn_cls: 0.0979, rpn_box: 0.0473, rcnn_cls: 0.1533, rcnn_box 0.2380
+Crop image "002848_f": 1000x192 -> 384x192
+Crop image "003898_f": 1000x370 -> 671x370
+Crop image "003898": 1000x370 -> 740x370
+[session 1][epoch  5/ 8][iter 1500/2501]
+loss: 0.6857, learning rate: 1.00e-03, time cost: 6.102746
+rpn_cls: 0.1429, rpn_box: 0.0334, rcnn_cls: 0.3267, rcnn_box 0.2257
+Crop image "006569": 1000x458 -> 916x458
+Crop image "008923": 1000x418 -> 836x418
+[session 1][epoch  5/ 8][iter 1600/2501]
+loss: 0.6588, learning rate: 1.00e-03, time cost: 6.178961
+rpn_cls: 0.5219, rpn_box: 0.4858, rcnn_cls: 0.3733, rcnn_box 0.2435
+Crop image "007819_f": 1000x416 -> 832x416
+Crop image "008053": 488x1000 -> 488x976
+Crop image "008995": 312x1000 -> 312x493
+Crop image "003939": 1000x396 -> 792x396
+Crop image "000200_f": 1000x498 -> 996x498
+[session 1][epoch  5/ 8][iter 1700/2501]
+loss: 0.6387, learning rate: 1.00e-03, time cost: 6.206313
+rpn_cls: 0.2579, rpn_box: 0.2788, rcnn_cls: 0.6185, rcnn_box 0.2957
+Crop image "006524": 1000x194 -> 388x194
+Crop image "008633": 1000x494 -> 988x494
+[session 1][epoch  5/ 8][iter 1800/2501]
+loss: 0.6243, learning rate: 1.00e-03, time cost: 6.152943
+rpn_cls: 0.4444, rpn_box: 0.1963, rcnn_cls: 0.5071, rcnn_box 0.3036
+Crop image "003939_f": 1000x396 -> 792x396
+Crop image "008923_f": 1000x418 -> 798x418
+Crop image "000306_f": 1000x352 -> 704x352
+[session 1][epoch  5/ 8][iter 1900/2501]
+loss: 0.6488, learning rate: 1.00e-03, time cost: 6.133911
+rpn_cls: 0.1197, rpn_box: 0.0417, rcnn_cls: 0.0542, rcnn_box 0.0790
+Crop image "008338": 1000x336 -> 672x336
+[session 1][epoch  5/ 8][iter 2000/2501]
+loss: 0.6782, learning rate: 1.00e-03, time cost: 6.236915
+rpn_cls: 0.0964, rpn_box: 0.0469, rcnn_cls: 0.2291, rcnn_box 0.2242
+Crop image "006524_f": 1000x194 -> 388x194
+Crop image "008053_f": 488x1000 -> 488x976
+[session 1][epoch  5/ 8][iter 2100/2501]
+loss: 0.6725, learning rate: 1.00e-03, time cost: 6.238127
+rpn_cls: 0.1269, rpn_box: 0.0557, rcnn_cls: 0.3106, rcnn_box 0.2749
+Crop image "000262_f": 1000x392 -> 784x392
+Crop image "000463_f": 1000x350 -> 700x350
+[session 1][epoch  5/ 8][iter 2200/2501]
+loss: 0.6749, learning rate: 1.00e-03, time cost: 6.266549
+rpn_cls: 0.2235, rpn_box: 0.0455, rcnn_cls: 0.3209, rcnn_box 0.2467
+Crop image "006569_f": 1000x458 -> 874x458
+Crop image "007923_f": 1000x470 -> 940x470
+Crop image "004675_f": 1000x380 -> 756x380
+[session 1][epoch  5/ 8][iter 2300/2501]
+loss: 0.6178, learning rate: 1.00e-03, time cost: 6.402012
+rpn_cls: 0.0749, rpn_box: 0.0297, rcnn_cls: 0.0820, rcnn_box 0.1026
+Crop image "000262": 1000x392 -> 550x392
+[session 1][epoch  5/ 8][iter 2400/2501]
+loss: 0.6246, learning rate: 1.00e-03, time cost: 6.303129
+rpn_cls: 0.2709, rpn_box: 0.1641, rcnn_cls: 0.1509, rcnn_box 0.0765
+Crop image "000306": 1000x352 -> 704x352
+Crop image "001676": 1000x472 -> 944x472
+Crop image "001346_f": 1000x458 -> 911x458
+Crop image "005337": 1000x446 -> 806x446
+[session 1][epoch  5/ 8][iter 2500/2501]
+loss: 0.6825, learning rate: 1.00e-03, time cost: 6.327818
+rpn_cls: 0.3028, rpn_box: 0.2411, rcnn_cls: 0.2985, rcnn_box 0.1707
+Model saved: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007/frcnn_1_5.pth
+[session 1][epoch  6/ 8][iter    0/2501]
+loss: 0.3758, learning rate: 2.00e-04, time cost: 0.066282
+rpn_cls: 0.1357, rpn_box: 0.0430, rcnn_cls: 0.1064, rcnn_box 0.0908
+Crop image "000463": 1000x350 -> 655x350
+Crop image "008633": 1000x494 -> 988x494
+Crop image "005260": 1000x470 -> 940x470
+Crop image "002848": 1000x192 -> 384x192
+Crop image "002594": 1000x470 -> 940x470
+[session 1][epoch  6/ 8][iter  100/2501]
+loss: 0.6155, learning rate: 2.00e-04, time cost: 6.480864
+rpn_cls: 0.1134, rpn_box: 0.0771, rcnn_cls: 0.1584, rcnn_box 0.1554
+Crop image "003939_f": 1000x396 -> 792x396
+Crop image "000306_f": 1000x352 -> 704x352
+[session 1][epoch  6/ 8][iter  200/2501]
+loss: 0.6029, learning rate: 2.00e-04, time cost: 6.453597
+rpn_cls: 0.0714, rpn_box: 0.0168, rcnn_cls: 0.0454, rcnn_box 0.0662
+Crop image "004876": 1000x496 -> 992x496
+Crop image "000306": 1000x352 -> 704x352
+Crop image "007323_f": 456x1000 -> 456x912
+[session 1][epoch  6/ 8][iter  300/2501]
+loss: 0.6279, learning rate: 2.00e-04, time cost: 6.248528
+rpn_cls: 0.1276, rpn_box: 0.0428, rcnn_cls: 0.1010, rcnn_box 0.0715
+Crop image "008338": 1000x336 -> 672x336
+Crop image "008923": 1000x418 -> 836x418
+[session 1][epoch  6/ 8][iter  400/2501]
+loss: 0.5991, learning rate: 2.00e-04, time cost: 6.278914
+rpn_cls: 0.2062, rpn_box: 0.1837, rcnn_cls: 0.3715, rcnn_box 0.3047
+Crop image "004675_f": 1000x380 -> 756x380
+[session 1][epoch  6/ 8][iter  500/2501]
+loss: 0.5549, learning rate: 2.00e-04, time cost: 6.322026
+rpn_cls: 0.1424, rpn_box: 0.0537, rcnn_cls: 0.2107, rcnn_box 0.2030
+[session 1][epoch  6/ 8][iter  600/2501]
+loss: 0.5702, learning rate: 2.00e-04, time cost: 6.413059
+rpn_cls: 0.3822, rpn_box: 0.0594, rcnn_cls: 0.1033, rcnn_box 0.0394
+Crop image "003898": 1000x370 -> 740x370
+[session 1][epoch  6/ 8][iter  700/2501]
+loss: 0.5968, learning rate: 2.00e-04, time cost: 6.446342
+rpn_cls: 0.1114, rpn_box: 0.0206, rcnn_cls: 0.2370, rcnn_box 0.1814
+Crop image "007113": 318x1000 -> 318x636
+Crop image "003939": 1000x396 -> 792x396
+Crop image "002594_f": 1000x470 -> 940x470
+Crop image "006501_f": 1000x422 -> 844x422
+[session 1][epoch  6/ 8][iter  800/2501]
+loss: 0.5989, learning rate: 2.00e-04, time cost: 6.478123
+rpn_cls: 0.2200, rpn_box: 0.0658, rcnn_cls: 0.3291, rcnn_box 0.3144
+Crop image "008053_f": 488x1000 -> 488x976
+[session 1][epoch  6/ 8][iter  900/2501]
+loss: 0.5851, learning rate: 2.00e-04, time cost: 6.400965
+rpn_cls: 0.1820, rpn_box: 0.0414, rcnn_cls: 0.1240, rcnn_box 0.2835
+Crop image "001676": 1000x472 -> 944x472
+Crop image "001172_f": 1000x374 -> 748x374
+[session 1][epoch  6/ 8][iter 1000/2501]
+loss: 0.6171, learning rate: 2.00e-04, time cost: 6.296531
+rpn_cls: 0.2020, rpn_box: 0.0437, rcnn_cls: 0.1775, rcnn_box 0.2492
+Crop image "005260_f": 1000x470 -> 816x470
+Crop image "006524": 1000x194 -> 388x194
+Crop image "001557_f": 1000x278 -> 556x278
+Crop image "007323": 456x1000 -> 456x912
+Crop image "004876_f": 1000x496 -> 964x496
+[session 1][epoch  6/ 8][iter 1100/2501]
+loss: 0.5710, learning rate: 2.00e-04, time cost: 6.308813
+rpn_cls: 0.1295, rpn_box: 0.0088, rcnn_cls: 0.0775, rcnn_box 0.1058
+Crop image "003024": 1000x416 -> 832x416
+[session 1][epoch  6/ 8][iter 1200/2501]
+loss: 0.5714, learning rate: 2.00e-04, time cost: 6.325593
+rpn_cls: 0.1666, rpn_box: 0.0578, rcnn_cls: 0.1894, rcnn_box 0.2499
+Crop image "001557": 1000x278 -> 556x278
+[session 1][epoch  6/ 8][iter 1300/2501]
+loss: 0.5935, learning rate: 2.00e-04, time cost: 6.334745
+rpn_cls: 0.1258, rpn_box: 0.0383, rcnn_cls: 0.1376, rcnn_box 0.1529
+Crop image "007923": 1000x470 -> 886x470
+Crop image "000262_f": 1000x392 -> 784x392
+Crop image "008338_f": 1000x336 -> 672x336
+Crop image "005337_f": 1000x446 -> 892x446
+[session 1][epoch  6/ 8][iter 1400/2501]
+loss: 0.5457, learning rate: 2.00e-04, time cost: 6.285942
+rpn_cls: 0.1150, rpn_box: 0.0181, rcnn_cls: 0.1051, rcnn_box 0.1201
+Crop image "008053": 488x1000 -> 488x976
+Crop image "000200_f": 1000x498 -> 996x498
+Crop image "000200": 1000x498 -> 983x498
+Crop image "008995_f": 312x1000 -> 312x493
+Crop image "001676_f": 1000x472 -> 944x472
+[session 1][epoch  6/ 8][iter 1500/2501]
+loss: 0.5812, learning rate: 2.00e-04, time cost: 6.408800
+rpn_cls: 0.1402, rpn_box: 0.0182, rcnn_cls: 0.0905, rcnn_box 0.1111
+[session 1][epoch  6/ 8][iter 1600/2501]
+loss: 0.5933, learning rate: 2.00e-04, time cost: 6.368505
+rpn_cls: 0.2567, rpn_box: 0.0368, rcnn_cls: 0.2426, rcnn_box 0.1545
+Crop image "008995": 312x1000 -> 312x493
+Crop image "001172": 1000x374 -> 748x374
+Crop image "004675": 1000x380 -> 760x380
+Crop image "007819": 1000x416 -> 832x416
+[session 1][epoch  6/ 8][iter 1700/2501]
+loss: 0.5633, learning rate: 2.00e-04, time cost: 6.312405
+rpn_cls: 0.1016, rpn_box: 0.0135, rcnn_cls: 0.1418, rcnn_box 0.0797
+Crop image "008633_f": 1000x494 -> 988x494
+Crop image "002848_f": 1000x192 -> 384x192
+[session 1][epoch  6/ 8][iter 1800/2501]
+loss: 0.5688, learning rate: 2.00e-04, time cost: 6.390488
+rpn_cls: 0.1679, rpn_box: 0.0512, rcnn_cls: 0.1670, rcnn_box 0.1348
+Crop image "007113_f": 318x1000 -> 318x636
+Crop image "008213_f": 1000x448 -> 896x448
+Crop image "001346_f": 1000x458 -> 911x458
+[session 1][epoch  6/ 8][iter 1900/2501]
+loss: 0.5649, learning rate: 2.00e-04, time cost: 6.385455
+rpn_cls: 0.1488, rpn_box: 0.0181, rcnn_cls: 0.1988, rcnn_box 0.2808
+Crop image "000463_f": 1000x350 -> 700x350
+Crop image "006501": 1000x422 -> 805x422
+[session 1][epoch  6/ 8][iter 2000/2501]
+loss: 0.5506, learning rate: 2.00e-04, time cost: 6.402829
+rpn_cls: 0.1183, rpn_box: 0.0358, rcnn_cls: 0.1847, rcnn_box 0.2455
+Crop image "007819_f": 1000x416 -> 832x416
+Crop image "005337": 1000x446 -> 806x446
+Crop image "003024_f": 1000x416 -> 832x416
+Crop image "008923_f": 1000x418 -> 798x418
+Crop image "000262": 1000x392 -> 550x392
+[session 1][epoch  6/ 8][iter 2100/2501]
+loss: 0.5948, learning rate: 2.00e-04, time cost: 6.387845
+rpn_cls: 0.3088, rpn_box: 0.0802, rcnn_cls: 0.3515, rcnn_box 0.4319
+Crop image "007923_f": 1000x470 -> 940x470
+Crop image "006569_f": 1000x458 -> 874x458
+Crop image "006524_f": 1000x194 -> 388x194
+[session 1][epoch  6/ 8][iter 2200/2501]
+loss: 0.5682, learning rate: 2.00e-04, time cost: 6.588449
+rpn_cls: 0.1610, rpn_box: 0.0435, rcnn_cls: 0.1993, rcnn_box 0.2438
+Crop image "003898_f": 1000x370 -> 671x370
+Crop image "001346": 1000x458 -> 916x458
+[session 1][epoch  6/ 8][iter 2300/2501]
+loss: 0.5622, learning rate: 2.00e-04, time cost: 6.409649
+rpn_cls: 0.1648, rpn_box: 0.0705, rcnn_cls: 0.1324, rcnn_box 0.1566
+Crop image "006569": 1000x458 -> 916x458
+[session 1][epoch  6/ 8][iter 2400/2501]
+loss: 0.5994, learning rate: 2.00e-04, time cost: 6.355742
+rpn_cls: 0.1955, rpn_box: 0.0229, rcnn_cls: 0.1012, rcnn_box 0.0791
+Crop image "008213": 1000x448 -> 723x448
+[session 1][epoch  6/ 8][iter 2500/2501]
+loss: 0.5794, learning rate: 2.00e-04, time cost: 6.358899
+rpn_cls: 0.1673, rpn_box: 0.1277, rcnn_cls: 0.2331, rcnn_box 0.2384
+Model saved: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007/frcnn_1_6.pth
+[session 1][epoch  7/ 8][iter    0/2501]
+loss: 0.3861, learning rate: 2.00e-04, time cost: 0.064881
+rpn_cls: 0.1882, rpn_box: 0.0312, rcnn_cls: 0.0676, rcnn_box 0.0991
+Crop image "003898": 1000x370 -> 740x370
+Crop image "003024_f": 1000x416 -> 832x416
+Crop image "001557_f": 1000x278 -> 556x278
+Crop image "008213": 1000x448 -> 723x448
+[session 1][epoch  7/ 8][iter  100/2501]
+loss: 0.6303, learning rate: 2.00e-04, time cost: 6.426175
+rpn_cls: 0.2250, rpn_box: 0.0979, rcnn_cls: 0.2460, rcnn_box 0.2830
+Crop image "000262_f": 1000x392 -> 784x392
+Crop image "008923": 1000x418 -> 836x418
+Crop image "006569_f": 1000x458 -> 874x458
+Crop image "006501_f": 1000x422 -> 844x422
+Crop image "004675": 1000x380 -> 760x380
+[session 1][epoch  7/ 8][iter  200/2501]
+loss: 0.5372, learning rate: 2.00e-04, time cost: 6.475070
+rpn_cls: 0.1786, rpn_box: 0.2285, rcnn_cls: 0.1772, rcnn_box 0.1133
+Crop image "004876": 1000x496 -> 992x496
+Crop image "006569": 1000x458 -> 916x458
+Crop image "002594": 1000x470 -> 940x470
+Crop image "007113_f": 318x1000 -> 318x636
+[session 1][epoch  7/ 8][iter  300/2501]
+loss: 0.5789, learning rate: 2.00e-04, time cost: 6.490270
+rpn_cls: 0.2162, rpn_box: 0.0576, rcnn_cls: 0.1962, rcnn_box 0.2628
+Crop image "008995": 312x1000 -> 312x493
+[session 1][epoch  7/ 8][iter  400/2501]
+loss: 0.6133, learning rate: 2.00e-04, time cost: 6.417658
+rpn_cls: 0.3541, rpn_box: 0.1501, rcnn_cls: 0.2519, rcnn_box 0.2771
+Crop image "004675_f": 1000x380 -> 756x380
+Crop image "008213_f": 1000x448 -> 896x448
+[session 1][epoch  7/ 8][iter  500/2501]
+loss: 0.5703, learning rate: 2.00e-04, time cost: 6.356706
+rpn_cls: 0.2024, rpn_box: 0.2334, rcnn_cls: 0.1138, rcnn_box 0.1843
+Crop image "008633_f": 1000x494 -> 988x494
+Crop image "003939": 1000x396 -> 792x396
+Crop image "008633": 1000x494 -> 988x494
+[session 1][epoch  7/ 8][iter  600/2501]
+loss: 0.5617, learning rate: 2.00e-04, time cost: 6.323495
+rpn_cls: 0.0902, rpn_box: 0.0250, rcnn_cls: 0.1129, rcnn_box 0.1670
+Crop image "003939_f": 1000x396 -> 792x396
+Crop image "000306_f": 1000x352 -> 704x352
+Crop image "007923_f": 1000x470 -> 940x470
+Crop image "005337_f": 1000x446 -> 892x446
+[session 1][epoch  7/ 8][iter  700/2501]
+loss: 0.5478, learning rate: 2.00e-04, time cost: 6.464031
+rpn_cls: 0.1890, rpn_box: 0.0448, rcnn_cls: 0.2844, rcnn_box 0.2958
+Crop image "001346": 1000x458 -> 916x458
+[session 1][epoch  7/ 8][iter  800/2501]
+loss: 0.5342, learning rate: 2.00e-04, time cost: 6.480282
+rpn_cls: 0.1273, rpn_box: 0.0168, rcnn_cls: 0.1256, rcnn_box 0.1614
+Crop image "003024": 1000x416 -> 832x416
+[session 1][epoch  7/ 8][iter  900/2501]
+loss: 0.5411, learning rate: 2.00e-04, time cost: 6.689340
+rpn_cls: 0.1901, rpn_box: 0.0385, rcnn_cls: 0.1253, rcnn_box 0.1251
+Crop image "000200": 1000x498 -> 983x498
+Crop image "006524": 1000x194 -> 388x194
+[session 1][epoch  7/ 8][iter 1000/2501]
+loss: 0.6215, learning rate: 2.00e-04, time cost: 6.684692
+rpn_cls: 0.1958, rpn_box: 0.0617, rcnn_cls: 0.2107, rcnn_box 0.2319
+Crop image "007323": 456x1000 -> 456x912
+Crop image "001676_f": 1000x472 -> 944x472
+Crop image "003898_f": 1000x370 -> 671x370
+[session 1][epoch  7/ 8][iter 1100/2501]
+loss: 0.5838, learning rate: 2.00e-04, time cost: 6.517902
+rpn_cls: 0.1314, rpn_box: 0.0363, rcnn_cls: 0.2099, rcnn_box 0.2164
+Crop image "001676": 1000x472 -> 944x472
+Crop image "000306": 1000x352 -> 704x352
+Crop image "008995_f": 312x1000 -> 312x493
+Crop image "001172": 1000x374 -> 748x374
+Crop image "002848_f": 1000x192 -> 384x192
+[session 1][epoch  7/ 8][iter 1200/2501]
+loss: 0.5736, learning rate: 2.00e-04, time cost: 6.469966
+rpn_cls: 0.0949, rpn_box: 0.0043, rcnn_cls: 0.0829, rcnn_box 0.1317
+Crop image "001346_f": 1000x458 -> 911x458
+[session 1][epoch  7/ 8][iter 1300/2501]
+loss: 0.5349, learning rate: 2.00e-04, time cost: 6.522064
+rpn_cls: 0.2540, rpn_box: 0.1765, rcnn_cls: 0.3530, rcnn_box 0.3599
+Crop image "008338_f": 1000x336 -> 672x336
+Crop image "001557": 1000x278 -> 556x278
+[session 1][epoch  7/ 8][iter 1400/2501]
+loss: 0.5678, learning rate: 2.00e-04, time cost: 6.547242
+rpn_cls: 0.1624, rpn_box: 0.0465, rcnn_cls: 0.2045, rcnn_box 0.3096
+[session 1][epoch  7/ 8][iter 1500/2501]
+loss: 0.5413, learning rate: 2.00e-04, time cost: 6.628283
+rpn_cls: 0.0299, rpn_box: 0.0157, rcnn_cls: 0.0984, rcnn_box 0.0565
+Crop image "007113": 318x1000 -> 318x636
+Crop image "000200_f": 1000x498 -> 996x498
+Crop image "001172_f": 1000x374 -> 748x374
+[session 1][epoch  7/ 8][iter 1600/2501]
+loss: 0.5754, learning rate: 2.00e-04, time cost: 6.704477
+rpn_cls: 0.1372, rpn_box: 0.0325, rcnn_cls: 0.1401, rcnn_box 0.1442
+[session 1][epoch  7/ 8][iter 1700/2501]
+loss: 0.5597, learning rate: 2.00e-04, time cost: 6.666275
+rpn_cls: 0.1767, rpn_box: 0.0319, rcnn_cls: 0.1226, rcnn_box 0.0670
+Crop image "005337": 1000x446 -> 806x446
+Crop image "002848": 1000x192 -> 384x192
+[session 1][epoch  7/ 8][iter 1800/2501]
+loss: 0.5583, learning rate: 2.00e-04, time cost: 6.610199
+rpn_cls: 0.3151, rpn_box: 0.0375, rcnn_cls: 0.2516, rcnn_box 0.2467
+Crop image "008053_f": 488x1000 -> 488x976
+Crop image "007923": 1000x470 -> 886x470
+[session 1][epoch  7/ 8][iter 1900/2501]
+loss: 0.5783, learning rate: 2.00e-04, time cost: 6.548523
+rpn_cls: 0.0841, rpn_box: 0.0121, rcnn_cls: 0.0732, rcnn_box 0.1111
+Crop image "000262": 1000x392 -> 550x392
+Crop image "006501": 1000x422 -> 805x422
+Crop image "008053": 488x1000 -> 488x976
+[session 1][epoch  7/ 8][iter 2000/2501]
+loss: 0.5660, learning rate: 2.00e-04, time cost: 6.564637
+rpn_cls: 0.1377, rpn_box: 0.0163, rcnn_cls: 0.0503, rcnn_box 0.0503
+Crop image "000463": 1000x350 -> 655x350
+Crop image "007819": 1000x416 -> 832x416
+[session 1][epoch  7/ 8][iter 2100/2501]
+loss: 0.5339, learning rate: 2.00e-04, time cost: 6.630188
+rpn_cls: 0.0193, rpn_box: 0.0361, rcnn_cls: 0.0842, rcnn_box 0.1234
+[session 1][epoch  7/ 8][iter 2200/2501]
+loss: 0.6013, learning rate: 2.00e-04, time cost: 6.710015
+rpn_cls: 0.1415, rpn_box: 0.0302, rcnn_cls: 0.0714, rcnn_box 0.0824
+Crop image "007819_f": 1000x416 -> 832x416
+Crop image "005260": 1000x470 -> 940x470
+Crop image "008923_f": 1000x418 -> 798x418
+Crop image "008338": 1000x336 -> 672x336
+[session 1][epoch  7/ 8][iter 2300/2501]
+loss: 0.5721, learning rate: 2.00e-04, time cost: 6.648949
+rpn_cls: 0.1154, rpn_box: 0.0638, rcnn_cls: 0.1065, rcnn_box 0.1295
+Crop image "004876_f": 1000x496 -> 964x496
+Crop image "000463_f": 1000x350 -> 700x350
+Crop image "005260_f": 1000x470 -> 816x470
+Crop image "006524_f": 1000x194 -> 388x194
+Crop image "002594_f": 1000x470 -> 940x470
+[session 1][epoch  7/ 8][iter 2400/2501]
+loss: 0.5800, learning rate: 2.00e-04, time cost: 6.787428
+rpn_cls: 0.1545, rpn_box: 0.0498, rcnn_cls: 0.1084, rcnn_box 0.1979
+Crop image "007323_f": 456x1000 -> 456x912
+[session 1][epoch  7/ 8][iter 2500/2501]
+loss: 0.5446, learning rate: 2.00e-04, time cost: 6.765182
+rpn_cls: 0.1188, rpn_box: 0.0562, rcnn_cls: 0.1485, rcnn_box 0.0964
+Model saved: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007/frcnn_1_7.pth
+[session 1][epoch  8/ 8][iter    0/2501]
+loss: 0.3989, learning rate: 2.00e-04, time cost: 0.070924
+rpn_cls: 0.0870, rpn_box: 0.0348, rcnn_cls: 0.1206, rcnn_box 0.1565
+Crop image "005260": 1000x470 -> 940x470
+Crop image "008338_f": 1000x336 -> 672x336
+Crop image "006524_f": 1000x194 -> 388x194
+[session 1][epoch  8/ 8][iter  100/2501]
+loss: 0.5407, learning rate: 2.00e-04, time cost: 6.896538
+rpn_cls: 0.2031, rpn_box: 0.0476, rcnn_cls: 0.1719, rcnn_box 0.2431
+Crop image "008995_f": 312x1000 -> 312x493
+Crop image "008923": 1000x418 -> 836x418
+[session 1][epoch  8/ 8][iter  200/2501]
+loss: 0.5681, learning rate: 2.00e-04, time cost: 6.864097
+rpn_cls: 0.0900, rpn_box: 0.1322, rcnn_cls: 0.1172, rcnn_box 0.1466
+Crop image "008633": 1000x494 -> 988x494
+[session 1][epoch  8/ 8][iter  300/2501]
+loss: 0.5541, learning rate: 2.00e-04, time cost: 6.852369
+rpn_cls: 0.0620, rpn_box: 0.0325, rcnn_cls: 0.2070, rcnn_box 0.1212
+Crop image "008633_f": 1000x494 -> 988x494
+[session 1][epoch  8/ 8][iter  400/2501]
+loss: 0.5355, learning rate: 2.00e-04, time cost: 6.857141
+rpn_cls: 0.1685, rpn_box: 0.1096, rcnn_cls: 0.1688, rcnn_box 0.2150
+Crop image "005337": 1000x446 -> 806x446
+Crop image "000463": 1000x350 -> 655x350
+Crop image "004675": 1000x380 -> 760x380
+Crop image "008338": 1000x336 -> 672x336
+[session 1][epoch  8/ 8][iter  500/2501]
+loss: 0.5452, learning rate: 2.00e-04, time cost: 7.021290
+rpn_cls: 0.0780, rpn_box: 0.0287, rcnn_cls: 0.2470, rcnn_box 0.3104
+Crop image "000306_f": 1000x352 -> 704x352
+Crop image "004675_f": 1000x380 -> 756x380
+Crop image "003939_f": 1000x396 -> 792x396
+[session 1][epoch  8/ 8][iter  600/2501]
+loss: 0.6130, learning rate: 2.00e-04, time cost: 6.786619
+rpn_cls: 0.2471, rpn_box: 0.0641, rcnn_cls: 0.2643, rcnn_box 0.3309
+[session 1][epoch  8/ 8][iter  700/2501]
+loss: 0.5447, learning rate: 2.00e-04, time cost: 6.793347
+rpn_cls: 0.2178, rpn_box: 0.0321, rcnn_cls: 0.1268, rcnn_box 0.1557
+Crop image "001676": 1000x472 -> 944x472
+Crop image "006501_f": 1000x422 -> 844x422
+[session 1][epoch  8/ 8][iter  800/2501]
+loss: 0.5805, learning rate: 2.00e-04, time cost: 6.678012
+rpn_cls: 0.1336, rpn_box: 0.0146, rcnn_cls: 0.0877, rcnn_box 0.1108
+Crop image "000200_f": 1000x498 -> 996x498
+Crop image "003898": 1000x370 -> 740x370
+Crop image "005260_f": 1000x470 -> 816x470
+[session 1][epoch  8/ 8][iter  900/2501]
+loss: 0.5482, learning rate: 2.00e-04, time cost: 6.620021
+rpn_cls: 0.2659, rpn_box: 0.0279, rcnn_cls: 0.2888, rcnn_box 0.3116
+Crop image "002848_f": 1000x192 -> 384x192
+Crop image "001557": 1000x278 -> 556x278
+Crop image "008923_f": 1000x418 -> 798x418
+Crop image "001346_f": 1000x458 -> 911x458
+[session 1][epoch  8/ 8][iter 1000/2501]
+loss: 0.5517, learning rate: 2.00e-04, time cost: 6.634387
+rpn_cls: 0.0267, rpn_box: 0.0247, rcnn_cls: 0.2144, rcnn_box 0.1655
+Crop image "001676_f": 1000x472 -> 944x472
+Crop image "002848": 1000x192 -> 384x192
+Crop image "007923": 1000x470 -> 886x470
+[session 1][epoch  8/ 8][iter 1100/2501]
+loss: 0.5637, learning rate: 2.00e-04, time cost: 6.661309
+rpn_cls: 0.0781, rpn_box: 0.0609, rcnn_cls: 0.2396, rcnn_box 0.1750
+Crop image "008053_f": 488x1000 -> 488x976
+Crop image "003024_f": 1000x416 -> 832x416
+[session 1][epoch  8/ 8][iter 1200/2501]
+loss: 0.5280, learning rate: 2.00e-04, time cost: 6.779082
+rpn_cls: 0.0938, rpn_box: 0.0903, rcnn_cls: 0.3036, rcnn_box 0.3228
+Crop image "007113_f": 318x1000 -> 318x636
+Crop image "007323_f": 456x1000 -> 456x912
+Crop image "007923_f": 1000x470 -> 940x470
+Crop image "000200": 1000x498 -> 983x498
+Crop image "002594": 1000x470 -> 940x470
+[session 1][epoch  8/ 8][iter 1300/2501]
+loss: 0.5635, learning rate: 2.00e-04, time cost: 6.792728
+rpn_cls: 0.0346, rpn_box: 0.0179, rcnn_cls: 0.0195, rcnn_box 0.0343
+Crop image "008213": 1000x448 -> 723x448
+[session 1][epoch  8/ 8][iter 1400/2501]
+loss: 0.5540, learning rate: 2.00e-04, time cost: 6.787443
+rpn_cls: 0.0833, rpn_box: 0.0221, rcnn_cls: 0.1664, rcnn_box 0.0979
+Crop image "001346": 1000x458 -> 916x458
+[session 1][epoch  8/ 8][iter 1500/2501]
+loss: 0.6052, learning rate: 2.00e-04, time cost: 6.848839
+rpn_cls: 0.1291, rpn_box: 0.0518, rcnn_cls: 0.1358, rcnn_box 0.2003
+Crop image "004876": 1000x496 -> 992x496
+Crop image "000262": 1000x392 -> 550x392
+Crop image "007819_f": 1000x416 -> 832x416
+[session 1][epoch  8/ 8][iter 1600/2501]
+loss: 0.5874, learning rate: 2.00e-04, time cost: 6.934409
+rpn_cls: 0.1583, rpn_box: 0.0486, rcnn_cls: 0.2968, rcnn_box 0.2512
+Crop image "001172": 1000x374 -> 748x374
+Crop image "006501": 1000x422 -> 805x422
+Crop image "001557_f": 1000x278 -> 556x278
+[session 1][epoch  8/ 8][iter 1700/2501]
+loss: 0.5349, learning rate: 2.00e-04, time cost: 6.824391
+rpn_cls: 0.1248, rpn_box: 0.0307, rcnn_cls: 0.1335, rcnn_box 0.1503
+Crop image "002594_f": 1000x470 -> 940x470
+Crop image "004876_f": 1000x496 -> 964x496
+Crop image "000262_f": 1000x392 -> 784x392
+[session 1][epoch  8/ 8][iter 1800/2501]
+loss: 0.5681, learning rate: 2.00e-04, time cost: 6.740702
+rpn_cls: 0.1006, rpn_box: 0.0521, rcnn_cls: 0.0674, rcnn_box 0.1102
+Crop image "007113": 318x1000 -> 318x636
+Crop image "007819": 1000x416 -> 832x416
+[session 1][epoch  8/ 8][iter 1900/2501]
+loss: 0.5538, learning rate: 2.00e-04, time cost: 6.872017
+rpn_cls: 0.1248, rpn_box: 0.0186, rcnn_cls: 0.2184, rcnn_box 0.1880
+Crop image "005337_f": 1000x446 -> 892x446
+Crop image "008213_f": 1000x448 -> 896x448
+[session 1][epoch  8/ 8][iter 2000/2501]
+loss: 0.5550, learning rate: 2.00e-04, time cost: 6.726386
+rpn_cls: 0.1780, rpn_box: 0.0171, rcnn_cls: 0.1197, rcnn_box 0.1495
+[session 1][epoch  8/ 8][iter 2100/2501]
+loss: 0.5373, learning rate: 2.00e-04, time cost: 6.777525
+rpn_cls: 0.2023, rpn_box: 0.0441, rcnn_cls: 0.2397, rcnn_box 0.3164
+Crop image "008995": 312x1000 -> 312x493
+Crop image "006524": 1000x194 -> 388x194
+Crop image "003024": 1000x416 -> 832x416
+Crop image "008053": 488x1000 -> 488x976
+[session 1][epoch  8/ 8][iter 2200/2501]
+loss: 0.5504, learning rate: 2.00e-04, time cost: 6.780807
+rpn_cls: 0.1505, rpn_box: 0.0177, rcnn_cls: 0.0774, rcnn_box 0.0643
+Crop image "003939": 1000x396 -> 792x396
+Crop image "001172_f": 1000x374 -> 748x374
+Crop image "003898_f": 1000x370 -> 671x370
+Crop image "006569": 1000x458 -> 916x458
+Crop image "006569_f": 1000x458 -> 874x458
+[session 1][epoch  8/ 8][iter 2300/2501]
+loss: 0.5581, learning rate: 2.00e-04, time cost: 6.789757
+rpn_cls: 0.3212, rpn_box: 0.0812, rcnn_cls: 0.3574, rcnn_box 0.3625
+Crop image "000306": 1000x352 -> 704x352
+Crop image "007323": 456x1000 -> 456x912
+Crop image "000463_f": 1000x350 -> 700x350
+[session 1][epoch  8/ 8][iter 2400/2501]
+loss: 0.5819, learning rate: 2.00e-04, time cost: 6.897868
+rpn_cls: 0.2070, rpn_box: 0.2429, rcnn_cls: 0.2597, rcnn_box 0.2374
+[session 1][epoch  8/ 8][iter 2500/2501]
+loss: 0.5557, learning rate: 2.00e-04, time cost: 6.843554
+rpn_cls: 0.1802, rpn_box: 0.0340, rcnn_cls: 0.1763, rcnn_box 0.2260
+Model saved: /home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/decay_gamma_02_20260728T161148Z/resnet18/voc_2007/frcnn_1_8.pth
+Train finished.

@@ -1,0 +1,59 @@
+{
+  "created_at": "2026-07-28T14:39:51.691191Z",
+  "data": {
+    "color_mode": "RGB",
+    "horizontal_flip_training": true,
+    "image_range": 1,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "test_dataset": "voc_2007_val",
+    "train_dataset": "voc_2007_train"
+  },
+  "environment": {
+    "cuda_runtime": "12.1",
+    "cudnn": 8902,
+    "gpu": "NVIDIA GeForce RTX 4090",
+    "python": "3.8.20",
+    "pytorch": "2.1.2",
+    "torchvision": "0.16.2"
+  },
+  "git_commit": "110e9e36704da378990ab80b2b3382345ca5d030",
+  "inference": {
+    "cuda_visible_devices": "0",
+    "evaluation_metric": "VOC2007 11-point AP at IoU=0.5",
+    "max_detections_per_image": 100,
+    "nms_threshold": 0.3,
+    "score_threshold": 0.05
+  },
+  "model": {
+    "backbone": "resnet18",
+    "checkpoint": "/home/seonghyeon/faster-rcnn-pytorch/data/models/tuning/lr_3e-3_20260728T141933Z/resnet18/voc_2007/frcnn_1_8.pth",
+    "checkpoint_sha256": "32205fec1b3537b4a5b3aa651220a0b01f0b768a90482e3ef10b7225ec77f94b",
+    "class_agnostic_bbox_regression": false,
+    "epoch": 8,
+    "pretrained_weights": "/home/seonghyeon/faster-rcnn-pytorch/data/pretrained_model/resnet18.pth",
+    "pretrained_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+    "session": 1
+  },
+  "random_seed": 1337,
+  "training": {
+    "batch_size": 2,
+    "learning_rate": 0.003,
+    "lr_decay_gamma": 0.1,
+    "lr_decay_step": 5,
+    "momentum": 0.9,
+    "optimizer": "SGD",
+    "total_epochs": 8,
+    "weight_decay": 0.0005
+  },
+  "trial_name": "lr_3e-3",
+  "varied_parameter": "learning_rate"
+}

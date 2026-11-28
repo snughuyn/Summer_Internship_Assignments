@@ -1,0 +1,41 @@
+@'
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.so
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Datasets
+CIFAR10_data/
+cifar-10-batches-py/
+datasets/
+
+# Model weights
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npy
+*.safetensors
+
+# Training checkpoints
+checkpoints/
+runs/
+
+# Virtual environments
+venv/
+.venv/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Compressed files
+*.zip
+*.tar
+*.gz
+'@ | Set-Content -Encoding utf8 .gitignore
